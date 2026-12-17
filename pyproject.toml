@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leet-rank"
+version = "0.1.0"
+description = "Retrieve and validate the LeetCode problem catalog"
+requires-python = ">=3.11"
+dependencies = ["httpx==0.28.1", "python-dotenv==1.2.2"]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2"]
+
+[project.scripts]
+leet-rank-fetch = "leet_rank.fetch:main"
+leet-rank-validate = "leet_rank.validate:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
