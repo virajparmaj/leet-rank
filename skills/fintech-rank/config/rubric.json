@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "scoring_version": "2.0",
+  "basis": "Expert judgment for a statistics MS returning to algorithms",
+  "weights": {"direct": 50, "foundations": 30, "learning": 20},
+  "mix": {"fraud": 40, "underwriting": 35, "monitoring": 25},
+  "profiles": {
+    "fraud": {
+      "decision": "Score an authorization for allow, challenge, review or decline.",
+      "available": "Request, prior events and device links received before authorization. Disputes mature later.",
+      "tasks": "Build velocity and graph features, fit a rare-event classifier, calibrate scores and rank cards under review capacity.",
+      "skills": "Streaming state, entity resolution, imbalance, chronological validation and cost-sensitive thresholds.",
+      "evaluation": "Compare precision at capacity, recall, missed dollars and false declines on mature outcomes within a latency budget.",
+      "drill": "Replay authorizations in arrival order with a dispute lag. Compare a rule and classifier at fixed review capacity, including customer friction and latency."
+    },
+    "underwriting": {
+      "decision": "Estimate default risk to approve, price or set an origination limit.",
+      "available": "Application and bureau or cash-flow snapshots released by decision time. Defaults require a fixed performance horizon and rejects may lack outcomes.",
+      "tasks": "Build as-of features, compare logistic and tree models, calibrate probability of default and evaluate a cutoff.",
+      "skills": "Point-in-time joins, missingness, sample selection, calibration, expected loss and subgroup checks.",
+      "evaluation": "Check discrimination and calibration by vintage out of time. Trade lost good borrowers against default loss at an approval target.",
+      "drill": "Fit a default baseline on mature vintages. Compare Brier score and calibration by segment, vary loss given default and exposure, and state what rejected cases leave unidentified."
+    },
+    "monitoring": {
+      "decision": "Rescore existing loans for delinquency intervention or trigger model review.",
+      "available": "Balances, utilization and repayment history through each statement cutoff. Future arrears and cures are censored near the data end.",
+      "tasks": "Construct account-month panels, predict roll-forward risk, compare cohorts at equal age and detect drift.",
+      "skills": "Window features, censoring, transition rates, model monitoring and intervention evaluation.",
+      "evaluation": "Compare predicted and observed delinquency by vintage and exposure. Weigh missed deterioration against unnecessary contacts under capacity.",
+      "drill": "Monitor drift and calibration separately on mature account-months. Simulate a missing feed, define an alert and distinguish predictive lift from treatment effects."
+    }
+  },
+  "tiers": {"S": 85, "A": 75, "B": 60, "C": 45, "D": 30, "E": 0},
+  "practice": {
+    "skills": {"sql": 2, "time": 2, "sampling": 1, "rates": 1, "state": 1},
+    "difficulty": {"Easy": 2, "Medium": 4, "Hard": 1},
+    "profiles": {"fraud": 1, "underwriting": 1, "monitoring": 1}
+  },
+  "catalog_practice": {"size": 25, "skills": {"sql": 5, "time": 4, "sampling": 2, "rates": 2, "state": 4}, "difficulty": {"Easy": 5, "Medium": 12, "Hard": 2}, "profiles": {"fraud": 2, "underwriting": 2, "monitoring": 2}}
+}

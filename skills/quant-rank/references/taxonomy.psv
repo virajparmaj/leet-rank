@@ -1,0 +1,36 @@
+family|concepts|workflow|refs
+scan|arrays vectors traversal reduction|aggregate returns exposures or contributions|emp vg
+hash|hashing counting membership key lookup|match identifiers and reconcile positions|ad ss21
+sort|sorting merging two pointers|merge ordered event streams|eng book
+search|searching binary search lower and upper bounds|find last known observation or breakpoint|eng
+select|selection order statistics heaps quantiles|rank securities and screen tail scenarios|bt code
+prefix|prefix sums products range differences|compound paths or query additive PnL|emp
+window|sliding windows rolling calculations|lagged signals and rolling risk estimates|cvx eng
+interval|intervals overlap sweep line|join validity ranges and event windows|eng
+stream|streaming algorithms online updates heaps|monitor live quote statistics|book eng
+monotone|monotonic structures stacks deques|maintain trailing extrema efficiently|eng
+probability|probability expectation conditional probability symmetry|condition scenario outcomes and derive transition probabilities|risk jpdf1
+sample|randomization sampling simulation rejection|sample scenarios and build permutation controls|risk
+count|combinatorics counting arguments symmetry|count equally likely outcomes before simulating|jpdf1
+proof|mathematical induction invariants recurrence relations|defend a bound or prove an update|qn
+games|game theory decisions|reason under strategic response|sig
+numeric|numerical stability floating point error propagation|protect compounded values and estimates|emp cvx
+linear|linear algebra matrices dot products covariance|compute covariance correlation and exposures|cvx blk
+optimize|optimization constraints feasibility binary search|reason about capacity limits and turnover|man1 bt
+dp|dynamic programming state-space modeling memoization|derive sequential decisions or propagate state|risk
+greedy|greedy methods exchange arguments|schedule disjoint intervals or allocate limits|dim
+graph|graph algorithms shortest paths connectivity union-find|schedule pipelines or identify connected records|qd
+tree|trees recursion traversal|walk dependency hierarchies|qd
+index|segment trees Fenwick trees range indexing|update range statistics after corrections|qd
+divide|divide and conquer partitioning|split and recombine computations|qd
+backtrack|backtracking constraint pruning|enumerate tiny feasible sets|man1
+bits|bit manipulation masks encodings|represent compact flags in feeds|book
+geometry|computational geometry slopes orientation|specialized spatial reasoning only|-
+sql_join|SQL joining keys nulls missing observations|reconcile holdings to universe and preserve unmatched rows|ad ss21
+sql_group|SQL aggregation grouped calculations conditional totals|weighted exposures and attribution by group|vg ad
+sql_order|SQL window functions ranking time alignment|within-sector ranking and as-of features|code eng
+frame|pandas data transformations missing observations efficient vectorized operations|clean and reshape panels with point-in-time controls|code bout
+infra|caching queues concurrency amortized design|maintain research infrastructure and event state|qd book
+text|strings parsing validation|normalize identifiers and feed formats|ad
+trick|representation-specific trick or artificial restriction|no default financial use|-
+stats|histograms weighted moments inference prerequisites|summarize distributions without expanding observations|cvx risk

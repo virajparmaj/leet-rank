@@ -1,0 +1,57 @@
+id|pool|fraud|underwriting|monitoring|investment|portfolio|quant|why
+10|quant||||0|0|0|Pattern grammar has no direct research decision.
+49|quant||||1|1|1|Order-independent signatures rarely represent security identifiers.
+54|quant||||0|0|0|Spiral traversal offers no exposure calculation.
+167|quant||||0|1|0|Sorted pair matching needs separate transaction keys.
+177|quant||||2|2|1|Distinct ordinal thresholds retain tie caveats.
+181|quant||||3|2|1|Compare issuer and parent metrics through a hierarchy.
+191|quant||||0|0|0|Bit counts do not describe investment exposures.
+196|quant||||2|3|3|Vendor deduplication needs a justified survivor rule.
+206|quant||||0|0|0|Reversing links is a state exercise.
+209|quant||||1|2|2|Volume thresholds work with positive flows only.
+242|quant||||2|3|2|Compare position key frequencies before reconciliation.
+262|quant||||1|3|3|Define eligible counterparties before comparing execution failures by day.
+283|quant||||0|0|0|In-place compaction teaches no market missingness policy.
+547|quant||||1|1|1|Connectivity alone says little about economic exposure.
+550|quant||||2|2|3|Follow a first observation cohort over a fixed horizon before testing persistence.
+602|quant||||1|2|1|Degree counts could summarize counterparty links without measuring exposure.
+607|quant||||2|3|2|Find positions missing a qualifying vendor relationship.
+610|quant||||0|0|0|A triangle test provides SQL syntax only.
+619|quant||||1|1|1|Singleton checks support narrow data audits.
+620|quant||||0|0|0|Simple filters supply little domain practice.
+626|quant||||0|0|0|Adjacent swaps have no clear research application.
+692|quant||||2|2|2|Count frequent observations with reproducible tie breaks.
+704|quant||||1|1|1|Exact search is a prerequisite for release lookups.
+721|quant||||2|2|2|Resolve vendor links only after validating identifier continuity.
+724|quant||||0|0|0|Exact side balance is a restrictive diagnostic.
+739|quant||||1|2|3|Future breach times support outcome construction only.
+933|quant||||1|2|3|Estimate event intensity on a trailing clock with ordered arrivals.
+973|quant||||2|2|3|Peer distance requires comparable standardized dimensions.
+974|quant||||0|0|0|Divisibility has no defensible return interpretation.
+1004|quant||||1|2|2|Find prolonged threshold runs allowing a few exceptions.
+1045|quant||||3|3|2|Check issuer metric or constituent coverage against a fixed reference list.
+1070|quant||||3|2|3|Retain all first-year reports for an issuer cohort.
+1169|quant||||0|1|1|Symmetric windows can audit feeds but would leak future observations.
+1174|quant||||2|2|2|Compare reporting timeliness on first observations only.
+1204|quant||||1|3|2|A fixed-priority exposure budget lacks portfolio optimization.
+1341|quant||||3|2|2|Separate peer leaders from time-specific rankings.
+2043|quant||||1|3|2|Replay cash balances after checking availability and settlement.
+2241|quant||||0|0|0|Fixed denominations impose an artificial constraint.
+2878|quant||||0|0|0|Checking shape is familiar.
+2879|quant||||0|0|0|Previewing rows is familiar.
+2880|quant||||1|1|1|One issuer lookup supports a basic inspection.
+2881|quant||||1|1|1|Scalar scaling is a basic transformation.
+2884|quant||||1|1|1|Scalar scaling is a basic transformation.
+2885|quant||||2|2|2|Harmonize vendor columns before comparison.
+2886|quant||||1|1|1|Casting values requires a separate precision audit.
+2888|quant||||2|3|3|Stack periodic holdings or research extracts after checking schema.
+2891|quant||||3|2|3|Filter and sort peer metrics at a fixed cutoff.
+4|fintech|2|1|2||||Combining two sorted samples is a specialized quantile substep.
+42|fintech|0|0|0||||Future extrema cannot support live scores.
+188|fintech|0|0|0||||Hindsight optimization does not model a lending decision.
+384|fintech|2|3|3||||Permutation controls require exchangeability within the relevant time and entity groups.
+470|fintech|1|1|1||||Rejection is a simulation prerequisite only.
+688|fintech|1|2|3||||Propagate repayment states with an absorbing default state after estimating transition rates.
+837|fintech|1|2|3||||A stopping recurrence can inform delinquency threshold scenarios under a fitted law.
+1093|fintech|3|3|4||||Summarize binned score distributions for drift analysis. Calibration requires outcomes.
+1251|fintech|2|3|3||||Join effective terms before computing weighted exposures. A price average is no risk estimate.

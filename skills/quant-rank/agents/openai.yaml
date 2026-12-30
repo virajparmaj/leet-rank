@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quant Rank"
+  short_description: "Rank the full catalog for investing and quant research"
+  default_prompt: "Use $quant-rank to refresh both full rankings and explain the investment practice set and separate research drills."

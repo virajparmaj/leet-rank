@@ -1,0 +1,59 @@
+id|technique|context|boundary
+array|Arrays and strings|SP JUP|Parse records and align feature columns
+hash|Hash maps and sets|TH NET|Index entities by stable keys
+count|Counting and frequencies|RF JAV|Count repeated entities at a declared grain
+sort|Sorting|K|Order review candidates
+custom|Custom sorting|K|Resolve tied scores with deterministic keys
+pointers|Two pointers|SP|Scan ordered event pairs when order permits
+slide|Sliding windows|VEL|Maintain recent activity without rescanning
+prefix|Prefix sums|VEL JAV|Difference cumulative exposures
+difference|Difference arrays|JAV|Batch interval exposure changes on regular grids
+binary|Binary search|ASOF|Search sorted thresholds or times
+feasible|Binary search on answers|JCL|Only for monotone feasibility
+interval|Intervals|VEL|Combine overlapping observation periods
+heap|Heaps and priority queues|K|Maintain bounded live candidates
+topk|Top K|K|Limit a risk queue
+stack|Stacks|ML|Nested input validation
+queue|Queues|VEL|Expire ordered events
+monotone|Monotonic structures|VEL|Rolling extremes when ordinary sums fail
+greedy|Greedy algorithms|K|Choose equal cost items only with justification
+dp|Dynamic programming|ML|Constrained recurrence, limited analyst evidence
+graph|Graph traversal|NET LINK|Trace identity links
+component|Connected components|NET|Group indirectly linked identities
+union|Union-find|NET|Incrementally merge links
+tree|Trees|ML|Traverse hierarchies, distinct from model fitting
+recurse|Recursion and backtracking|ML|Enumerate small search spaces
+list|Linked lists|ML|Update pointer-based state
+bits|Bit manipulation|ML|Compact flags
+trie|Tries|ML|Prefix indexes
+sample|Sampling|JCI K|Draw audit subsets with a stated design
+random|Randomized algorithms|JCI|Simulate assignment or sample streams
+probability|Probability|AF UE|Reason about sampling and uncertainty
+combo|Combinatorics|UP|Count small exact outcomes
+matrix|Matrix operations|JUP|Align model arrays, avoid equating rotations with ML
+simulation|Simulation|JCL|Replay policies on ordered inputs
+stream|Streaming algorithms|VEL|Bound online feature state
+join|Joins|PP CH|Match event and entity tables without multiplying totals
+self|Self joins|SS JAV|Align multiple periods per account
+group|Aggregation|CH RF|Summarize segmented exposure
+conditional|Conditional aggregation|RF|Count outcomes within eligible populations
+window|Window functions|PP CH|Compare events while retaining row detail
+rank|Ranking and partitioning|CH K|Order candidates within groups
+running|Running totals|SS|Trace cumulative balances
+rolling|Rolling calculations|VEL JAV|Track recent levels
+date|Date arithmetic|JAV|Separate calendar offsets from row gaps
+retention|Retention|JCI JAV|Measure return after activation
+cohort|Cohort analysis|JKO|Compare vintages at equal age
+islands|Gaps and islands|JAV VEL|Detect consecutive breach periods
+dedup|Deduplication|TH|Define keys and survivor rules
+null|Null handling|ASOF JUP|Separate absent records from zeros
+cte|CTEs and subqueries|HK|Stage intermediate populations
+relation|Relational reasoning|PP PA|Reason about grain and inclusion
+groupby|pandas groupby|CP JAV|Summarize event panels
+merge|pandas merge|CP ASOF|Join features with cardinality checks
+reshape|pandas reshape|CP JKO|Change observation grain for vintage matrices
+transform|pandas transform and vectorization|CP JUP|Compute aligned row features
+frame|DataFrame basics|CP|Check shape and schema
+asof|Point-in-time lookup|ASOF LAG|Use only features available at decision time
+rule|Rule evaluation|AV2 JAF|Apply eligibility predicates
+other|Other or unresolved|BA|Neutral pending semantic assessment

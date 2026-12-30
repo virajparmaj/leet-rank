@@ -1,0 +1,926 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "assessment": {
+      "type": "object",
+      "required": [
+        "id",
+        "input_hash",
+        "rubric_version",
+        "level",
+        "statement_source",
+        "operation",
+        "constraint",
+        "primary",
+        "secondary",
+        "simple",
+        "insight",
+        "state",
+        "trap",
+        "time",
+        "space",
+        "verification",
+        "channel",
+        "domain",
+        "connection",
+        "finance",
+        "follow_up",
+        "sources",
+        "interviews",
+        "minutes",
+        "prerequisites"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "input_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "rubric_version": {
+          "type": "string"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "statement_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "operation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "constraint": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "primary": {
+          "type": "string"
+        },
+        "secondary": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "simple": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "insight": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "state": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "trap": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "space": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verification": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "channel": {
+          "type": "string"
+        },
+        "domain": {
+          "type": "string"
+        },
+        "connection": {
+          "enum": [
+            "DIRECT",
+            "STRONG TRANSFER",
+            "PARTIAL TRANSFER",
+            "FOUNDATIONAL",
+            "SPECULATIVE",
+            "UNRELATED"
+          ]
+        },
+        "finance": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "follow_up": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "interviews": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "format",
+              "concept",
+              "similar",
+              "exact"
+            ]
+          }
+        },
+        "interview": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "transfer": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "foundation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "reasoning": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prerequisites": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "required": [
+        "id",
+        "metadata",
+        "judgment",
+        "scores",
+        "tiers",
+        "cluster",
+        "family",
+        "analysis",
+        "confidence",
+        "overall",
+        "tier",
+        "requires",
+        "mastery"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metadata": {
+          "type": "object",
+          "required": [
+            "id"
+          ]
+        },
+        "judgment": {
+          "type": "object",
+          "required": [
+            "id",
+            "direct",
+            "foundations",
+            "learning",
+            "skills",
+            "why",
+            "review_hash"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "direct": {
+              "type": "object",
+              "required": [
+                "fraud",
+                "underwriting",
+                "monitoring"
+              ],
+              "properties": {
+                "fraud": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "underwriting": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "monitoring": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4
+                }
+              },
+              "additionalProperties": false
+            },
+            "foundations": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "learning": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "skills": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            },
+            "why": {
+              "type": "string",
+              "minLength": 1
+            },
+            "review_hash": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          },
+          "additionalProperties": false
+        },
+        "scores": {
+          "type": "object",
+          "required": [
+            "overall",
+            "fraud",
+            "underwriting",
+            "monitoring"
+          ],
+          "properties": {
+            "overall": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "fraud": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "underwriting": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monitoring": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          "additionalProperties": false
+        },
+        "tiers": {
+          "type": "object",
+          "required": [
+            "overall",
+            "fraud",
+            "underwriting",
+            "monitoring"
+          ],
+          "properties": {
+            "overall": {
+              "enum": [
+                "S",
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ]
+            },
+            "fraud": {
+              "enum": [
+                "S",
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ]
+            },
+            "underwriting": {
+              "enum": [
+                "S",
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ]
+            },
+            "monitoring": {
+              "enum": [
+                "S",
+                "A",
+                "B",
+                "C",
+                "D",
+                "E"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "cluster": {
+          "type": "string",
+          "minLength": 1
+        },
+        "family": {
+          "type": "string",
+          "minLength": 1
+        },
+        "analysis": {
+          "$ref": "#/$defs/assessment"
+        },
+        "confidence": {
+          "type": "object",
+          "required": [
+            "task",
+            "method",
+            "transfer"
+          ],
+          "properties": {
+            "task": {
+              "enum": [
+                "statement",
+                "local statement review"
+              ]
+            },
+            "method": {
+              "enum": [
+                "checked",
+                "derived"
+              ]
+            },
+            "transfer": {
+              "const": "expert judgment"
+            }
+          },
+          "additionalProperties": false
+        },
+        "overall": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "tier": {
+          "enum": [
+            "S",
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        "requires": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "mastery": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": [
+    "view",
+    "goals",
+    "coverage",
+    "trace",
+    "blocked",
+    "separate_drills",
+    "rankings",
+    "selections",
+    "version",
+    "rubric",
+    "mix",
+    "weights",
+    "catalog_hash",
+    "assessments_hash",
+    "history_hash",
+    "pending",
+    "evaluations"
+  ],
+  "properties": {
+    "view": {
+      "enum": [
+        "overall",
+        "fraud",
+        "underwriting",
+        "monitoring"
+      ]
+    },
+    "goals": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "10",
+        "25",
+        "50",
+        "100",
+        "200"
+      ],
+      "properties": {
+        "10": {
+          "type": "object",
+          "required": [
+            "selected",
+            "shortfall",
+            "counts",
+            "unmet"
+          ],
+          "properties": {
+            "selected": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "shortfall": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "counts": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "unmet": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "25": {
+          "type": "object",
+          "required": [
+            "selected",
+            "shortfall",
+            "counts",
+            "unmet"
+          ],
+          "properties": {
+            "selected": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "shortfall": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "counts": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "unmet": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "50": {
+          "type": "object",
+          "required": [
+            "selected",
+            "shortfall",
+            "counts",
+            "unmet"
+          ],
+          "properties": {
+            "selected": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "shortfall": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "counts": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "unmet": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "100": {
+          "type": "object",
+          "required": [
+            "selected",
+            "shortfall",
+            "counts",
+            "unmet"
+          ],
+          "properties": {
+            "selected": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "shortfall": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "counts": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "unmet": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "200": {
+          "type": "object",
+          "required": [
+            "selected",
+            "shortfall",
+            "counts",
+            "unmet"
+          ],
+          "properties": {
+            "selected": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "shortfall": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "counts": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "unmet": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "trace": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "gain",
+          "score",
+          "covers",
+          "cluster"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "gain": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "covers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "cluster": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "blocked": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "separate_drills": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "rankings": {
+      "type": "object",
+      "required": [
+        "overall",
+        "fraud",
+        "underwriting",
+        "monitoring"
+      ],
+      "properties": {
+        "overall": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "fraud": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "underwriting": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "monitoring": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "selections": {
+      "type": "object",
+      "required": [
+        "10",
+        "25",
+        "50",
+        "100",
+        "200"
+      ],
+      "properties": {
+        "10": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "25": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "50": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "100": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "200": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rubric": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mix": {
+      "type": "object",
+      "required": [
+        "fraud",
+        "underwriting",
+        "monitoring"
+      ],
+      "properties": {
+        "fraud": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "underwriting": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "monitoring": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "weights": {
+      "type": "object",
+      "required": [
+        "direct",
+        "foundations",
+        "learning"
+      ],
+      "properties": {
+        "direct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "foundations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "learning": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "catalog_hash": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assessments_hash": {
+      "type": "string",
+      "minLength": 1
+    },
+    "history_hash": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pending": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "input_hash",
+          "rubric_version",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "input_hash": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rubric_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "stale",
+              "unreviewed",
+              "needs statement and method",
+              "needs judgment"
+            ]
+          },
+          "review_hash": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "evaluations": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/evaluation"
+      }
+    }
+  },
+  "additionalProperties": false
+}

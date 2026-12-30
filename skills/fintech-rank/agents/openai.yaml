@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fintech Rank"
+  short_description: "Rank the full catalog for fraud and lending ML"
+  default_prompt: "Use $fintech-rank to refresh both full rankings and explain the applied ML practice set and model drills."

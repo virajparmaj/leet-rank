@@ -1,0 +1,113 @@
+rank,id,title,difficulty,method,overall,fraud,underwriting,monitoring,foundations,learning,practice_order,why
+1,981,Time Based Key-Value Store,Medium,derived,95.0,87.5,100.0,100.0,4,4,15,Recover released features at application or monthly scoring time. Audit late revisions.
+2,1164,Product Price at a Given Date,Medium,derived,95.0,87.5,100.0,100.0,4,4,7,Reconstruct latest eligible limits or balances while preserving the universe.
+3,262,Trips and Users,Hard,derived,92.5,100.0,87.5,87.5,4,4,4,Define the eligible parties before calculating dispute rates.
+4,1193,Monthly Transactions I,Medium,checked,90.0,82.5,95.0,95.0,4,3,18,Compare monthly approval counts and approved exposure across cohorts.
+5,185,Department Top Three Salaries,Hard,checked,88.125,100.0,75.0,87.5,4,4,21,Find highest distinct risk bands by merchant. Count actual cases separately.
+6,1321,Restaurant Growth,Medium,checked,86.25,87.5,75.0,100.0,4,4,1,Daily aggregation before rolling controls the exposure window grain.
+7,215,Kth Largest Element in an Array,Medium,derived,85.0,100.0,75.0,75.0,4,4,8,Maintain a capacity cutoff and resolve ties separately.
+8,1934,Confirmation Rate,Medium,checked,83.75,82.5,95.0,70.0,4,3,41,Preserve applicants without requests. Separate missing outcomes from zeros in model evaluation.
+9,239,Sliding Window Maximum,Hard,derived,83.75,100.0,62.5,87.5,4,4,27,Maintain peak amounts over the last k events. Duration windows need timestamps.
+10,528,Random Pick with Weight,Medium,derived,82.5,75.0,87.5,87.5,4,4,29,Draw exposure-weighted audits and prove boundary probabilities. Check selection bias separately.
+11,295,Find Median from Data Stream,Hard,derived,78.75,87.5,62.5,87.5,4,4,10,Track streaming medians. A moving median also needs deletion.
+12,643,Maximum Average Subarray I,Easy,derived,78.125,82.5,70.0,82.5,4,3,9,Update a rolling amount mean. The full-history maximum is retrospective.
+13,178,Rank Scores,Medium,checked,77.5,77.5,77.5,77.5,4,2,6,Score bands preserve ties but cannot guarantee review capacity.
+14,933,Number of Recent Calls,Easy,checked,77.5,100.0,62.5,62.5,4,4,2,Expire timestamps for an online velocity feature under ordered arrival.
+15,721,Accounts Merge,Medium,derived,77.5,100.0,62.5,62.5,4,4,33,Shared identifiers connect accounts transitively. Validate household collisions.
+16,175,Combine Two Tables,Easy,checked,76.875,72.5,85.0,72.5,4,1,3,Preserve every applicant when attaching optional bureau fields.
+17,1174,Immediate Food Delivery II,Medium,derived,76.875,57.5,95.0,82.5,4,3,60,Compute first-application approval rates on a single eligible row per applicant.
+18,601,Human Traffic of Stadium,Hard,derived,76.875,75.0,62.5,100.0,4,4,35,Detect persistent delinquency after mapping scheduled months to consecutive IDs.
+19,56,Merge Intervals,Medium,derived,76.25,70.0,70.0,95.0,4,3,11,Union delinquency spells to avoid double-counting days.
+20,550,Game Play Analysis IV,Medium,derived,76.25,62.5,75.0,100.0,4,4,12,Use a common follow-up horizon for cohort outcomes. Handle censoring separately.
+21,347,Top K Frequent Elements,Medium,derived,75.625,95.0,57.5,70.0,4,3,13,Frequent alert keys reveal volume concentration and need risk denominators.
+22,303,Range Sum Query - Immutable,Easy,derived,73.125,70.0,70.0,82.5,4,3,16,Difference cumulative balances over static periods.
+23,703,Kth Largest Element in a Stream,Easy,derived,73.125,92.5,55.0,67.5,3,4,17,Maintain an online review cutoff without expirations.
+24,183,Customers Who Never Order,Easy,checked,72.5,65.0,77.5,77.5,4,2,40,Absence checks find missing bureau matches or missing scheduled reports.
+25,219,Contains Duplicate II,Easy,checked,72.5,95.0,57.5,57.5,4,3,24,Detect recent repeats by event distance. Clock time needs adaptation.
+26,398,Random Pick Index,Medium,derived,72.5,80.0,67.5,67.5,3,4,5,Sample flagged matches uniformly in one pass.
+27,35,Search Insert Position,Easy,derived,71.25,70.0,82.5,57.5,4,3,14,A lower bound locates a score band once cutoffs are fixed.
+28,2890,Reshape Data: Melt,Easy,derived,70.625,52.5,77.5,90.0,4,2,20,Convert repeated repayment columns to an account-period panel.
+29,1169,Invalid Transactions,Medium,derived,70.0,100.0,50.0,50.0,4,4,25,Retrospective conflict rules provide a fraud baseline. Future neighbors cannot enter live features.
+30,197,Rising Temperature,Easy,derived,68.75,70.0,57.5,82.5,4,3,22,Exact prior dates prevent comparing nonadjacent utilization snapshots.
+31,182,Duplicate Emails,Easy,derived,67.5,82.5,57.5,57.5,3,2,44,Find repeated identity keys before building linkage features.
+32,196,Delete Duplicate Emails,Easy,derived,67.5,75.0,62.5,62.5,3,3,58,Deduplicate retries only after choosing a meaningful survivor.
+33,607,Sales Person,Easy,derived,67.5,75.0,62.5,62.5,3,3,59,Find entities with no qualifying events within an observed population.
+34,380,Insert Delete GetRandom O(1),Medium,derived,67.5,67.5,67.5,67.5,3,4,45,Draw from a changing audit population without positional bias.
+35,1204,Last Person to Fit in the Bus,Medium,derived,66.875,62.5,75.0,62.5,3,3,28,An ordered exposure cap assumes a fixed priority policy.
+36,2889,Reshape Data: Pivot,Easy,derived,66.25,52.5,65.0,90.0,4,2,50,Panel reshaping supports a vintage matrix with unique cells.
+37,180,Consecutive Numbers,Medium,derived,66.25,75.0,50.0,75.0,3,3,19,Repeated response codes and consecutive statuses need a defined ordering.
+38,184,Department Highest Salary,Medium,derived,65.625,70.0,57.5,70.0,3,2,61,Surface group extremes and retain all ties.
+39,57,Insert Interval,Medium,derived,65.625,62.5,62.5,75.0,3,3,51,Update hardship spans under explicit endpoint rules.
+40,217,Contains Duplicate,Easy,checked,65.0,72.5,60.0,60.0,4,1,23,Key uniqueness protects transaction and feature counts.
+41,209,Minimum Size Subarray Sum,Medium,derived,65.0,80.0,55.0,55.0,3,4,62,Shrink positive purchase windows to find threshold bursts.
+42,602,Friend Requests II: Who Has the Most Friends,Medium,derived,65.0,87.5,50.0,50.0,3,3,30,Count linked endpoints for a graph degree feature.
+43,1045,Customers Who Bought All Products,Medium,derived,63.125,50.0,87.5,50.0,3,3,31,Check coverage of required application documents by distinct keys.
+44,692,Top K Frequent Words,Medium,derived,63.125,75.0,50.0,62.5,3,3,53,Stable ties support reproducible alert summaries.
+45,88,Merge Sorted Array,Easy,derived,62.5,62.5,62.5,62.5,3,3,32,Merge ordered feature batches while protecting unread records.
+46,560,Subarray Sum Equals K,Medium,checked,62.5,62.5,62.5,62.5,4,4,54,Count exact signed spans using prior prefixes. Real amounts need units.
+47,2887,Fill Missing Data,Easy,derived,61.875,57.5,70.0,57.5,3,2,34,Impute only documented structural zeros in features.
+48,1070,Product Sales Analysis III,Medium,derived,60.625,50.0,62.5,75.0,3,3,55,Preserve all first-period observations for vintage grouping.
+49,547,Number of Provinces,Medium,derived,60.0,75.0,50.0,50.0,3,3,26,Count linked groups given an adjacency matrix.
+50,3,Longest Substring Without Repeating Characters,Medium,derived,60.0,67.5,55.0,55.0,3,4,70,Distinct spans can adapt to device churn if arrival order is defined.
+51,875,Koko Eating Bananas,Medium,derived,60.0,67.5,55.0,55.0,3,4,36,Binary feasibility assumes monotone workload rather than empirical model loss.
+52,146,LRU Cache,Medium,derived,60.0,67.5,55.0,55.0,3,4,37,Recency eviction can bound a live feature cache.
+53,76,Minimum Window Substring,Hard,derived,60.0,67.5,55.0,55.0,3,4,73,Cover alert types in a burst after changing the character representation.
+54,1141,User Activity for the Past 30 Days I,Easy,derived,59.375,57.5,45.0,82.5,3,2,56,Count active borrowers at daily grain within a defined interval.
+55,53,Maximum Subarray,Medium,derived,58.125,55.0,55.0,67.5,3,4,38,Best contiguous sum can locate an adverse episode retrospectively.
+56,1004,Max Consecutive Ones III,Medium,derived,58.125,62.5,50.0,62.5,3,3,80,A bounded violation count can describe sustained declines.
+57,1341,Movie Rating,Medium,derived,58.125,62.5,50.0,62.5,3,3,39,Separate aggregate leaders support alert reporting.
+58,2882,Drop Duplicate Rows,Easy,derived,57.5,65.0,52.5,52.5,3,1,72,First occurrence is meaningful only with a defined input order.
+59,2883,Drop Missing Data,Easy,derived,56.875,52.5,65.0,52.5,3,1,57,Missing fields need exclusion rules and a selection-bias audit.
+60,49,Group Anagrams,Medium,derived,55.0,62.5,50.0,50.0,3,3,65,Canonical keys can group order-independent identifiers after validation.
+61,2891,Method Chaining,Easy,derived,55.0,62.5,50.0,50.0,2,2,42,Filter at a fixed threshold before sorting review candidates.
+62,207,Course Schedule,Medium,derived,55.0,55.0,55.0,55.0,3,4,43,Validate feature dependencies without claiming leakage detection.
+63,739,Daily Temperatures,Medium,derived,53.75,55.0,42.5,67.5,3,4,46,Future breach delays belong to outcomes only.
+64,121,Best Time to Buy and Sell Stock,Easy,derived,53.125,50.0,50.0,62.5,3,3,47,Running lows support a retrospective utilization rise measure.
+65,2043,Simple Bank System,Medium,derived,53.125,50.0,50.0,62.5,3,3,48,Replay valid ledger mutations before building historical balances.
+66,435,Non-overlapping Intervals,Medium,derived,53.125,50.0,50.0,62.5,3,3,49,Nonoverlap helps select distinct observation periods.
+67,181,Employees Earning More Than Their Managers,Easy,derived,52.5,45.0,57.5,57.5,3,2,52,A self-join can compare child and parent exposure.
+68,200,Number of Islands,Medium,derived,52.5,67.5,42.5,42.5,3,4,67,Reachability transfers after replacing grid edges with observed links.
+69,2888,Reshape Data: Concatenate,Easy,derived,50.625,40.0,52.5,65.0,3,1,63,Align monthly snapshots by name before stacking.
+70,176,Second Highest Salary,Medium,derived,50.0,50.0,50.0,50.0,2,2,77,Distinct score cutoffs ignore queue size with ties.
+71,177,Nth Highest Salary,Medium,derived,50.0,50.0,50.0,50.0,2,2,103,Parameterized ordinal lookup retains the same tie issue.
+72,242,Valid Anagram,Easy,derived,50.0,57.5,45.0,45.0,3,2,64,Compare key multiplicities before joining extracts.
+73,973,K Closest Points to Origin,Medium,derived,50.0,50.0,50.0,50.0,3,3,71,A distance cutoff needs meaningful feature scaling and validation.
+74,704,Binary Search,Easy,derived,45.0,45.0,45.0,45.0,3,2,66,Exact search is a precursor to score threshold lookup.
+75,1,Two Sum,Easy,checked,42.5,50.0,37.5,37.5,3,3,85,Complement lookup trains keyed matching. Amounts alone cannot link payments.
+76,619,Biggest Single Number,Easy,derived,37.5,37.5,37.5,37.5,2,2,81,Singleton filters only weakly support outlier checks.
+77,238,Product of Array Except Self,Medium,derived,37.5,37.5,37.5,37.5,3,3,82,Prefix and suffix reuse trains exclusion logic.
+78,2885,Rename Columns,Easy,derived,36.875,32.5,45.0,32.5,2,1,84,Align field names before joining bureau data.
+79,2886,Change Data Type,Easy,derived,36.875,32.5,45.0,32.5,2,1,89,Validate score precision before casting.
+80,155,Min Stack,Medium,derived,35.0,42.5,30.0,30.0,2,3,68,Reversible minima train state maintenance only.
+81,167,Two Sum II - Input Array Is Sorted,Medium,derived,35.0,42.5,30.0,30.0,2,3,78,Sorted amount matching still needs independent identifiers.
+82,208,Implement Trie (Prefix Tree),Medium,derived,35.0,42.5,30.0,30.0,2,3,69,Prefix lookup can index keys but is peripheral to detection.
+83,20,Valid Parentheses,Easy,derived,32.5,32.5,32.5,32.5,3,2,79,Nested validation is a stack exercise only.
+84,94,Binary Tree Inorder Traversal,Easy,derived,30.0,30.0,30.0,30.0,2,3,74,Traversal is distinct from fitting decision trees.
+85,198,House Robber,Medium,derived,30.0,30.0,30.0,30.0,2,3,86,Nonadjacency is an artificial lending constraint.
+86,206,Reverse Linked List,Easy,derived,30.0,30.0,30.0,30.0,2,3,87,Link reversal has no direct analytical use.
+87,626,Exchange Seats,Medium,derived,30.0,30.0,30.0,30.0,2,3,75,Alternating row swaps are peripheral to ordered features.
+88,46,Permutations,Medium,derived,30.0,30.0,30.0,30.0,2,3,76,Enumeration trains state restoration only.
+89,974,Subarray Sums Divisible by K,Medium,derived,30.0,30.0,30.0,30.0,2,3,96,Residue counting has a narrow model connection.
+90,2241,Design an ATM Machine,Medium,derived,30.0,30.0,30.0,30.0,2,3,88,Exact denomination constraints add little to risk assessment.
+91,15,3Sum,Medium,derived,30.0,30.0,30.0,30.0,2,3,90,Exact triple cancellation has no defensible model use here.
+92,322,Coin Change,Medium,derived,30.0,30.0,30.0,30.0,2,3,91,Exact change teaches recurrence design only.
+93,70,Climbing Stairs,Easy,derived,25.0,25.0,25.0,25.0,2,2,99,Recurrence basics only.
+94,2877,Create a DataFrame from List,Easy,derived,25.0,25.0,25.0,25.0,1,1,104,Table construction is already familiar.
+95,2880,Select Data,Easy,derived,25.0,25.0,25.0,25.0,1,1,108,Filtering a single ID is a basic audit step.
+96,2881,Create a New Column,Easy,derived,25.0,25.0,25.0,25.0,1,1,83,A scalar transformation is familiar.
+97,2884,Modify Columns,Easy,derived,25.0,25.0,25.0,25.0,1,1,110,A scalar transformation is familiar.
+98,78,Subsets,Medium,derived,25.0,25.0,25.0,25.0,2,2,92,Exhaustive subsets are limited to tiny inputs.
+99,104,Maximum Depth of Binary Tree,Easy,derived,25.0,25.0,25.0,25.0,2,2,93,Depth traversal offers little statistical learning.
+100,283,Move Zeroes,Easy,derived,25.0,25.0,25.0,25.0,2,2,100,Stable compaction offers limited feature-design practice.
+101,724,Find Pivot Index,Easy,derived,25.0,25.0,25.0,25.0,2,2,105,Balance equality is a restrictive diagnostic.
+102,141,Linked List Cycle,Easy,derived,22.5,22.5,22.5,22.5,1,3,97,Linked cycles do not model entity networks.
+103,51,N-Queens,Hard,derived,22.5,22.5,22.5,22.5,1,3,98,Constraint pruning does not train credit policy optimization.
+104,10,Regular Expression Matching,Hard,derived,22.5,22.5,22.5,22.5,1,3,107,Pattern grammar has little bearing on risk estimation.
+105,191,Number of 1 Bits,Easy,derived,17.5,17.5,17.5,17.5,1,2,94,Bit tricks offer little modeling leverage.
+106,136,Single Number,Easy,derived,17.5,17.5,17.5,17.5,1,2,101,Pair cancellation assumptions rarely describe real duplicate records.
+107,48,Rotate Image,Medium,derived,17.5,17.5,17.5,17.5,1,2,95,Grid rotation gives no model-fitting practice.
+108,54,Spiral Matrix,Medium,derived,17.5,17.5,17.5,17.5,1,2,102,Traversal order is incidental to panel analysis.
+109,610,Triangle Judgement,Easy,derived,12.5,12.5,12.5,12.5,1,1,109,A fixed triangle predicate adds little beyond familiar syntax.
+110,620,Not Boring Movies,Easy,derived,12.5,12.5,12.5,12.5,1,1,106,Familiar filtering and sorting only.
+111,2878,Get the Size of a DataFrame,Easy,derived,7.5,7.5,7.5,7.5,1,0,111,Shape inspection is a brief sanity check.
+112,2879,Display the First Three Rows,Easy,derived,7.5,7.5,7.5,7.5,1,0,112,Previewing rows adds little.

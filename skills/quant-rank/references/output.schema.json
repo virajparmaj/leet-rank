@@ -1,0 +1,547 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Investment preparation evaluation v2",
+  "type": "object",
+  "required": [
+    "version",
+    "metadata",
+    "analysis",
+    "concepts",
+    "modes",
+    "evidence",
+    "id",
+    "judgment",
+    "scores",
+    "tiers",
+    "cluster",
+    "family",
+    "confidence"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "difficulty": {
+          "type": "string",
+          "minLength": 1
+        },
+        "premium": {
+          "type": "boolean"
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "acceptance_rate": {
+          "type": "number"
+        },
+        "has_solution": {
+          "type": "boolean"
+        },
+        "has_video_solution": {
+          "type": "boolean"
+        }
+      }
+    },
+    "analysis": {
+      "type": "object",
+      "required": [
+        "id",
+        "family",
+        "cluster",
+        "reasoning",
+        "task",
+        "baseline",
+        "master",
+        "invariant",
+        "edge",
+        "application",
+        "practical",
+        "extension",
+        "prerequisites",
+        "limitation",
+        "input_hash",
+        "alternative",
+        "optimality",
+        "minutes",
+        "transfer",
+        "evidence"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "family": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cluster": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reasoning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "task": {
+          "type": "string",
+          "minLength": 1
+        },
+        "baseline": {
+          "type": "string",
+          "minLength": 1
+        },
+        "master": {
+          "type": "string",
+          "minLength": 1
+        },
+        "invariant": {
+          "type": "string",
+          "minLength": 1
+        },
+        "edge": {
+          "type": "string",
+          "minLength": 1
+        },
+        "application": {
+          "type": "string",
+          "minLength": 1
+        },
+        "practical": {
+          "type": "string",
+          "minLength": 1
+        },
+        "extension": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prerequisites": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limitation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "alternative": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "optimality": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "transfer": {
+          "enum": [
+            "DIRECT",
+            "STRONG TRANSFER",
+            "PARTIAL TRANSFER",
+            "FOUNDATIONAL",
+            "SPECULATIVE",
+            "UNRELATED"
+          ]
+        },
+        "ratings": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "minItems": 7,
+          "maxItems": 7
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          }
+        }
+      }
+    },
+    "concepts": {
+      "type": "string",
+      "minLength": 1
+    },
+    "modes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "metadata",
+          "statement",
+          "solution",
+          "interview"
+        ]
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "properties": {
+        "A": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          }
+        },
+        "B": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          }
+        },
+        "C": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          }
+        },
+        "D": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          }
+        },
+        "E": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "F": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "judgment": {
+      "type": "object",
+      "required": [
+        "id",
+        "direct",
+        "foundations",
+        "learning",
+        "skills",
+        "why",
+        "review_hash"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "direct": {
+          "type": "object",
+          "required": [
+            "investment",
+            "portfolio",
+            "quant"
+          ],
+          "properties": {
+            "investment": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "portfolio": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "quant": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            }
+          },
+          "additionalProperties": false
+        },
+        "foundations": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "learning": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "support": {
+          "type": "object",
+          "required": [
+            "source",
+            "statement",
+            "statement_ref",
+            "constraints"
+          ],
+          "properties": {
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "statement": {
+              "type": "string",
+              "minLength": 1
+            },
+            "statement_ref": {
+              "type": "string",
+              "minLength": 1
+            },
+            "constraints": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "scores": {
+      "type": "object",
+      "required": [
+        "overall",
+        "investment",
+        "portfolio",
+        "quant"
+      ],
+      "properties": {
+        "overall": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "investment": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "portfolio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "quant": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "additionalProperties": false
+    },
+    "tiers": {
+      "type": "object",
+      "required": [
+        "overall",
+        "investment",
+        "portfolio",
+        "quant"
+      ],
+      "properties": {
+        "overall": {
+          "enum": [
+            "S",
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        "investment": {
+          "enum": [
+            "S",
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        "portfolio": {
+          "enum": [
+            "S",
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        "quant": {
+          "enum": [
+            "S",
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "cluster": {
+      "type": "string",
+      "minLength": 1
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "confidence": {
+      "type": "object",
+      "required": [
+        "task",
+        "method",
+        "transfer",
+        "interview",
+        "application"
+      ],
+      "properties": {
+        "task": {
+          "enum": [
+            "statement",
+            "local statement review"
+          ]
+        },
+        "method": {
+          "enum": [
+            "checked",
+            "derived"
+          ]
+        },
+        "transfer": {
+          "const": "expert judgment"
+        },
+        "interview": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "F"
+          ]
+        },
+        "application": {
+          "enum": [
+            "D",
+            "E"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "link": {
+      "type": "object",
+      "required": [
+        "category",
+        "ref",
+        "scope"
+      ],
+      "properties": {
+        "category": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "match": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

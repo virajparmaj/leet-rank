@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "scoring_version": "2.0",
+  "basis": "Expert judgment for a statistics MS returning to algorithms",
+  "weights": {"direct": 50, "foundations": 30, "learning": 20},
+  "mix": {"investment": 30, "portfolio": 35, "quant": 35},
+  "profiles": {
+    "investment": {
+      "decision": "Recommend a stock or security relative to price, alternatives and downside.",
+      "available": "Filings, guidance, peer data and prices as released by the thesis date.",
+      "tasks": "Reconcile issuer histories, screen peers, forecast drivers, value cash flows and defend catalysts and downside.",
+      "skills": "Accounting links, comparable multiples, discounted cash flows, scenario sensitivity and research writing.",
+      "evaluation": "Check statement reconciliation, forecast errors, valuation sensitivity and thesis invalidation against a dated benchmark.",
+      "drill": "Build a dated issuer memo from filings. Reconcile earnings to cash, compare peers and a scenario DCF, then specify what would change the recommendation."
+    },
+    "portfolio": {
+      "decision": "Explain a portfolio result or recommend a rebalance under risk and mandate limits.",
+      "available": "Dated holdings, flows, corporate actions, prices, benchmark weights and exposures known at rebalance.",
+      "tasks": "Reconcile positions, chain returns, attribute active performance, estimate covariance and stress exposures.",
+      "skills": "Weighted aggregation, factor risk, drawdowns, tracking error, scenario losses and constrained optimization.",
+      "evaluation": "Reconcile contributions to active return, test risk forecasts and inspect concentration, turnover and costs against limits.",
+      "drill": "Reconcile a holdings panel to a benchmark. Attribute active return, estimate tracking error with a shrunk covariance matrix and stress a constrained rebalance after costs."
+    },
+    "quant": {
+      "decision": "Decide whether a systematic signal merits capital or further testing.",
+      "available": "Point-in-time security universe, released predictors and executable prices. Forward returns become labels only after the horizon.",
+      "tasks": "Align features and labels, form ranked signals, compare baselines and run walk-forward simulations.",
+      "skills": "Temporal joins, cross-sectional ranks, inference under dependence, simulation and reproducible research.",
+      "evaluation": "Test out-of-sample stability, multiple testing, turnover, drawdown and performance after costs and realistic fills.",
+      "drill": "Backtest a spread signal walk-forward against a simple baseline. Lag releases, include delistings and fees, separate overlapping labels and quantify uncertainty with blocks."
+    }
+  },
+  "tiers": {"S": 85, "A": 75, "B": 60, "C": 45, "D": 30, "E": 0},
+  "practice": {
+    "skills": {"sql": 2, "time": 2, "sampling": 1, "ranking": 1, "aggregation": 1},
+    "difficulty": {"Easy": 2, "Medium": 4, "Hard": 1},
+    "profiles": {"investment": 1, "portfolio": 1, "quant": 1}
+  },
+  "catalog_practice": {"size": 25, "skills": {"sql": 5, "time": 4, "sampling": 2, "ranking": 3, "aggregation": 3}, "difficulty": {"Easy": 5, "Medium": 12, "Hard": 2}, "profiles": {"investment": 2, "portfolio": 2, "quant": 2}}
+}

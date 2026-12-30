@@ -1,0 +1,3 @@
+# Investment validation
+
+See the [full audit and cross-pool comparison](../../VALIDATION.md) for the default run. The original investment sample contains 113 cards. Twenty-eight have their own statement evidence and 46 have matching applied statement reviews. The remaining 39 stay out of the reviewed pilot and receive provisional scores in the full catalog. The first ten reviewed pilot selections cover four SQL, five temporal, one sampling, three ranking and five aggregation tasks. All pilot minima pass. Run `.venv/bin/python skills/quant-rank/scripts/validate.py` for a local check. [Method fixtures](../scripts/examples_checked.py) exercise #53, #239 and #528.
