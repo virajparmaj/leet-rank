@@ -1,6 +1,39 @@
 # Leet Rank
 
-Retrieve the LeetCode problem catalog from API.SH and verify a local snapshot. Run the commands below from the repository root on macOS or Linux with Python 3.11 or newer.
+## My Fintech + Quant study plan
+
+Both lists cover the same 250 problems.
+
+- [Solve order](study-plan/solve-order.md) groups the problems into 25 blocks with prerequisites, review rules, and a 200-problem checkpoint.
+- [Importance ranking](study-plan/importance.md) shows the combined scores and each problem's position in the solve order.
+
+## Individual track rankings
+
+Open a list to see the **25-problem practice order** and **top 50 by score**. Each problem links directly to LeetCode.
+
+| List | Focus | Full local ranking |
+|---|---|---|
+| [Fintech Rank](reports/catalog/fintech.md) | Fraud, underwriting, loan monitoring | `reports/catalog/fintech.csv` |
+| [Quant Rank](reports/catalog/quant.md) | Investment research, portfolios, quantitative research | `reports/catalog/quant.csv` |
+
+Each list covers 4,143 problems. Practice draws from 121 reviewed problems and balances skills and difficulty. The other 4,022 scores are provisional topic estimates.
+
+## Refresh both lists offline
+
+From the repository root with Python 3.11+ and the verified local snapshot, run once.
+
+```sh
+python3 skills/rank_catalog.py
+```
+
+This refreshes the pages, CSVs, practice plans, review queue and validation in `reports/catalog/`. No API key is needed. For experiments, append `--out reports/custom` to keep the default lists intact.
+
+## Find your way around
+
+- **Current results** live in `reports/catalog/`. Only the two Markdown pages are included in Git. Open the local CSVs in a spreadsheet to search or filter all problems.
+- **Scoring and review** are explained in [Preparation](skills/PREPARATION.md) and [Validation](skills/VALIDATION.md). The [Fintech](skills/fintech-rank/SKILL.md) and [Quant](skills/quant-rank/SKILL.md) skills add pool-specific options. `.agents/skills/` links to these same folders.
+- **Local experiments** live in `reports/pilots/`. Older runs and the dated Fintech study guide are in `reports/archive/` and stay frozen.
+- **Source data** lives in `data/`. The commands below are for setup, validation and fetching a snapshot. Ranking currently expects the verified 4,143-ID catalog.
 
 ## Install and test
 
@@ -8,7 +41,8 @@ Retrieve the LeetCode problem catalog from API.SH and verify a local snapshot. R
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e '.[test]'
-python -m pytest
+python -m pytest tests skills/fintech-rank/tests
+python -m unittest discover -s skills/quant-rank/scripts
 ```
 
 Use your installed Python executable if it is newer than 3.11. The tests use mocked HTTP responses throughout and consume zero API credits.
@@ -20,14 +54,13 @@ cp -n .env.example .env
 chmod 600 .env
 ```
 
-Open `.env` locally and set `APISH_KEY` to your API.SH key. An existing environment variable takes precedence. Git ignores `.env`, the virtual environment, and generated data and reports.
+Open `.env` locally and set `APISH_KEY` to your API.SH key. An existing environment variable takes precedence. Git ignores `.env`, the virtual environment, and generated data and local reports except the two review pages.
 
 ## Fetch, resume, validate, and refresh
 
 | Task | Command |
 | --- | --- |
-| Fetch the catalog | `leet-rank-fetch` |
-| Resume an interrupted fetch | `leet-rank-fetch` |
+| Fetch or resume the catalog | `leet-rank-fetch` |
 | Validate the published snapshot offline | `leet-rank-validate` |
 | Start a fresh snapshot | `leet-rank-fetch --refresh` |
 
